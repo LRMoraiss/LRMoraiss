@@ -63,7 +63,6 @@ Sou desenvolvedor baseado em Fortaleza, CE com foco em soluções que conectam o
 | 🌐 **ARCA** | Plataforma de gestão para ONGs com RBAC e auditoria | React · tRPC · Drizzle · Neon |
 | 🛰️ **Aegis Protocol** | Segurança de dados LEO via blockchain — NASA Space Apps Top 5k | NestJS · Solidity · React |
 | ⚡ **VentusKit** | Monitoramento IoT de energia eólica com IA | ESP32-S3 · MQTT · Gemini AI |
-| 🔩 **Kiira Monitor** | Telemetria industrial em blockchain (Sepolia) | ESP32-S3 · Solidity · OLED |
 | 🌱 **FarmTech** | Sistema autônomo de cultivo hidropônico embarcado | C · Pico SDK · BitDogLab |
 
 ## 📊 GitHub Stats
